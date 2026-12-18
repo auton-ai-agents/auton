@@ -11,7 +11,7 @@ Auton is part of the [IntelStack](https://auton.b.intelstack.org) platform. Each
 
 🔗 **[auton.b.intelstack.org](https://auton.b.intelstack.org)**
 > **Platform Code**
-The Auton platform's source code is currently available only to organisations registered for evaluation. Express your interest at: [IntelStack](https://intelstack.org/contact)
+> The Auton platform's source code is currently available only to organisations registered for evaluation. Express your interest at: [IntelStack](https://intelstack.org/contact)
 
 > **Access is currently limited to staff of public-sector organisations.**
 > To request access:
