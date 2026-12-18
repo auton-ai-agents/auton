@@ -99,7 +99,7 @@ A shared assistant for all members that answers from an administrator-managed do
 
 ## Learn more
 
-- [Autons compared with other open-source bot platforms](auton_framework_comparison.html)
+- [Autons compared with other open-source bot platforms]([auton_framework_comparison.html](https://intelstack.org/page/autons-autonomous-ai-agents-for-people-and-organisations-3))
 
 ---
 
