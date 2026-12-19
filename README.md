@@ -5,7 +5,7 @@ Autons: Autonomous AI Agents for People and Organisations
 
 **Secure, governed AI bots for organisations — self-hosted, transparent and built for EU requirements.**
 
-Auton is part of the [IntelStack](https://auton.b.intelstack.org) platform. Each member of an organisation can create personal AI bots ("Autons") that chat, use tools, browse the web, work with files and data, and run scheduled tasks. The server — not the AI model — decides what actually happened, when work runs and where data and credentials may go.
+Auton is part of the [IntelStack](https://auton.b.intelstack.org) platform. Each member of an organisation can create personal AI bots ("Autons") that chat, use tools, browse the web, work with files and data, and run scheduled tasks. The platform provides multiple controls on what actually happened, when work runs and where data and credentials may go.
 
 ## Try Auton
 
@@ -26,8 +26,8 @@ Auton is part of the [IntelStack](https://auton.b.intelstack.org) platform. Each
 |---|---|
 | **Security** | Credentials the model can use but never read, an isolated and egress-filtered browser, and server-side checks before anything leaves the platform. |
 | **Governance** | Organisations, roles and administrator policies decide which capabilities each member may use, with usage limits and single sign-on. |
-| **Transparency** | Owners see every bot's settings, saved access, history and actions. Actions return server receipts instead of model claims. |
-| **EU compliance** | Self-hosted on infrastructure you choose (IntelStack runs on OVHcloud and Scaleway in Europe), with human approval for changes and deletion that removes a person's data. |
+| **Transparency** | Owners see bot's settings, saved access, history and actions. Actions return server receipts, when possible, instead of model claims. |
+| **EU compliance** | Self-hosted on infrastructure you choose (IntelStack has been tested on OVHcloud and Scaleway in Europe), with human approval for changes and deletion that removes a person's data. |
 
 ## Features
 
